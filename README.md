@@ -1,6 +1,11 @@
 # Olá, meu nome é Júlio Antunes Estrela 👋
 
 # 📚 Formação
+### USP - Universidade de São Paulo
+Sistemas de Informação
+- Síntese Jr.
+- Diretório Acadêmico de Sistemas (DASI)
+
 ### IFSP - Instituto Federal de São Paulo (Câmpus São Paulo)
 Técnico de Informática integrado ao Ensino Médio  
 ## Cursos
