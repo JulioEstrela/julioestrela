@@ -1,17 +1,36 @@
-# Olá, meu nome é Júlio Antunes Estrela 👋
+# Júlio Antunes Estrela 👋
 
 # 📚 Formação
-### USP - Universidade de São Paulo
+### <ins> USP - Universidade de São Paulo </ins>
 Sistemas de Informação
 - Síntese Jr.
 - Diretório Acadêmico de Sistemas (DASI)
 
-### IFSP - Instituto Federal de São Paulo (Câmpus São Paulo)
+### <ins> IFSP - Instituto Federal de São Paulo (Câmpus São Paulo) </ins>
 Técnico de Informática integrado ao Ensino Médio  
-## Cursos
-- Desenvolvimento Backend com Java - DIO (87h)
-- Desenvolvimento de Jogos Digitais em Unity - Senac (48h)
 
+# 💼 Experiência Profissional
+### <ins> Síntese Jr. USP </ins>
+  - Analista Comercial
+  - Desenvolvedor Frontend
+### <ins> BR Partners Banco de Investimento </ins>
+  - Desenvolvedor .Net
+
+## Cursos
+- FIAP - Sementes do Brasil Tech (188h)
+- DIO - Desenvolvimento Backend com Java (87h)
+- Senac - Desenvolvimento de Jogos Digitais em Unity (48h)
+
+# Stack
+- Desenvolvimento Back-end
+  - C# / .Net
+  - Java / Spring
+  - SQL (Mysql / SQLServer / MongoDB)
+  - Python
+- Desenvolvimento Front-end
+  - HTML / CSS / JavaScript / TypeScript
+  - Angular
+  - React
 
 # 🏆 Conquistas e Premiações
 |Medalha|Ano|
@@ -24,18 +43,6 @@ Técnico de Informática integrado ao Ensino Médio
 |🥈 Xadrez em Grupo IFSP - Medalha de Prata | 2023 |
 |🥉 ONC - Medalha de Bronze                 | 2021 |
 |🏅 OBMEP - Menção Honrosa                  | 2023 |
-
-# Área de Atuação
-- Desenvolvimento Back-end
-  - Java
-  - Spring
-  - MySQL
-  - Python
-  - Flask
-- Desenvolvimento Front-end
-  - HTML
-  - CSS
-  - JavaScript
 
 # Hobbies
 - 👨‍💻 Desafios de programação ([Beecrowd](https://judge.beecrowd.com/pt/profile/896287))
